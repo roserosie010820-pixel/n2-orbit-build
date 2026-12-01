@@ -1,0 +1,11 @@
+--- /root/orbit-build/setup.py.orig	2026-12-01 15:50:52.229228578 +0800
++++ /root/orbit-build/orbit-1.1.5.1/setup.py	2026-12-01 15:50:52.260758644 +0800
+@@ -74,7 +74,7 @@
+         version=CMDSTAN_VERSION,
+         overwrite=True,
+         verbose=True,
+-        cores=cpu_count(),
++        cores=1,
+         progress=True,
+         compiler=IS_WINDOWS,
+     );
